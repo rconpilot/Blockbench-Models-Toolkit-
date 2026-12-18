@@ -1,5 +1,7 @@
 # Blockbench Models Toolkit
 
+[![CI](https://github.com/rconpilot/Blockbench-Models-Toolkit-/actions/workflows/ci.yml/badge.svg)](https://github.com/rconpilot/Blockbench-Models-Toolkit-/actions/workflows/ci.yml)
+
 **Build Minecraft entity models — geometry, texture, UV atlas and animations — by writing a script.**
 
 No Blockbench in the loop, no editor, no plugin. A TypeScript script (or a plain JSON spec) goes in;
@@ -228,7 +230,7 @@ bones animated 83% · silhouette 26% coverage
 
 ```bash
 npm run typecheck     # tsc --noEmit
-npm test              # vitest — 111 tests
+npm test              # vitest — 128 tests
 npm run build         # tsc → dist/
 npm run smoke         # end-to-end: all examples, 35 checks (incl. the geometric gate)
 npm run verify        # typecheck + test + build
